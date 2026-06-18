@@ -1,1 +1,0 @@
-Weekly engineering sync discussing multimodal RAG, OCR, and vector databases.
