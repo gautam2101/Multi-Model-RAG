@@ -1,0 +1,76 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+
+# LLMs
+langchain-groq
+langchain-ollama
+
+# Vector Store
+faiss-cpu
+
+# Traditional Document Formats
+pypdf
+docx2txt
+pandas
+openpyxl
+
+# OCR
+easyocr
+pillow
+
+# Universal Document Processing
+docling
+
+# Audio / Video
+faster-whisper
+moviepy
+
+# Config
+python-dotenv
+
+# Utilities
+numpy
+tqdm
+
+langchain # for building language model applications
+langchain-openai # for using OpenAI's language models with LangChain
+langchain-groq # for using Groq's language models with LangChain
+langchain-community # for community-contributed modules and integrations
+faiss-cpu # for efficient similarity search and clustering of dense vectors
+tiktoken # for tokenization and counting tokens
+chromadb # vector database to store the converted text vectors
+sentence-transformers # its convert text to vector and store in chromadb
+pypdf # for working with PDF files
+python-dotenv # for loading environment variables from a .env file
+ipykernel # for running Jupyter notebooks
+pinecone-client # for using Pinecone's vector database services
+openai # for interacting with OpenAI's API
+groq # for interacting with Groq's API
+pandas # for data manipulation and analysis
+numpy # for numerical operations
+#UnstructuredPDFLoader # for loading PDF files using Unstructured library
+pymupdf  # for working with PDF files using PyMuPDF
+unstructured # for working with unstructured data, including PDFs
+unstructured[pdf] # for working with unstructured data, including PDFs (with PDF support)
+unstructured-inference
+python-docx # for working with Microsoft Word documents
+docx2txt # for converting Word documents to text
+openpyxl # for working with Excel files
+msoffcrypto-tool # for working with encrypted Microsoft Office files
+ipywidgets # for interactive widgets in Jupyter notebooks
+jq # for processing JSON data with jq syntax
+langchain-huggingface # for using Hugging Face's language models with LangChain
+transformers # for using Hugging Face's transformer models
+datasets # for using Hugging Face's datasets library
+matplotlib # for data visualization
+seaborn # for statistical data visualization
+scikit-learn # for machine learning and data preprocessing
+langchain-chroma # for using Chroma's vector database with LangChain
+langchain-experimental # for experimental features and modules in LangChain
