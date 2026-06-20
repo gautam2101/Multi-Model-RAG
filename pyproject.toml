@@ -16,6 +16,7 @@ dependencies = [
     "ipykernel",
     "ipywidgets",
     "jq",
+    "jsonpointer>=3.1.1",
     "langchain>=1.3.9",
     "langchain-chroma",
     "langchain-community>=0.4.2",

@@ -72,6 +72,36 @@ The primary goal is to transform heterogeneous data sources into a common docume
 
 ---
 
+# Folder 
+
+project/
+│
+├── data/
+│
+├── ingestion/
+│   ├── loaders/
+│   ├── factory.py
+│   └── ingestion_service.py
+│
+├── processing/
+│   ├── chunker.py
+│   ├── document_processor.py
+│   └── metadata_enricher.py
+│
+├── embedding/
+│   └── embedding_service.py
+│
+├── vectorstore/
+│   └── faiss_store.py
+│
+├── retrieval/
+│   ├── dense_retriever.py
+│   ├── sparse_retriever.py
+│   └── hybrid_retriever.py
+│
+└── main.py
+
+
 # Key Features
 
 * Multi-modal data ingestion
