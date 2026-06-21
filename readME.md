@@ -56,7 +56,7 @@ The primary goal is to transform heterogeneous data sources into a common docume
         ┌────────┬────────┬────────┬────────┐
         ▼        ▼        ▼        ▼        ▼
 
-     Dense     TF-IDF    BM25    Sparse    MMR
+     Dense     TF-IDF    BM25    Sparse   
 
         └────────┴────────┴────────┴────────┘
 
